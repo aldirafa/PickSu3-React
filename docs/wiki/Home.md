@@ -8,4 +8,4 @@ PickSu3 membantu sekolah menjalankan pemilihan mapel: siswa memilih, jadwal ters
 - [Instalasi sekolah](Instalasi-Sekolah.md): memasang PickSu3 untuk sekolah baru atau situs demo
 - [Arsitektur](Arsitektur.md): cara kerja di balik layar
 
-Ingin memakainya di sekolahmu? [Hubungi kami](https://thesettlement.id/).
+Ingin memakainya di sekolahmu? [Hubungi kami](https://thesettlement.id/websites/picksu3).
