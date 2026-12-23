@@ -2,7 +2,7 @@
 
 PickSu3 adalah platform pemilihan mapel untuk sekolah yang membolehkan siswa memilih pelajaran tahun berikutnya. Siswa memilih mapel, PickSu3 mencarikan kelas yang tidak bentrok dan masih ada kursinya.
 
-**[Coba demonya](https://picksu3-react.vercel.app)** | [Pasang di sekolahmu](https://thesettlement.id/websites/picksu3) | [Panduan lengkap](https://github.com/aldirafa/PickSu3-React/wiki) | [Coba di komputer sendiri](#coba-di-komputer-sendiri)
+**[Coba demonya](https://picksu3-react.vercel.app)** | [Pasang di sekolahmu](https://thesettlement.id/id/websites/picksu3) | [Panduan lengkap](https://github.com/aldirafa/PickSu3-React/wiki) | [Coba di komputer sendiri](#coba-di-komputer-sendiri)
 
 <img src="docs/gambar/siswa.png" width="100%" alt="Halaman siswa: daftar mapel dengan sisa kursi di kiri, papan jadwal mingguan di kanan.">
 
@@ -47,6 +47,6 @@ Next.js 16, React 19, TypeScript, Tailwind CSS 4, Drizzle ORM, dan Postgres (dis
 
 ## Pemakaian dan lisensi
 
-Kode ini terbuka untuk dilihat dan dinilai, tetapi bukan open source. Pemakaian di sekolah berbayar dan sudah termasuk bantuan pemasangan sampai berjalan. Kebutuhan khusus bisa ditambahkan per sekolah. [Hubungi kami](https://thesettlement.id/websites/picksu3), atau baca [LICENSE](LICENSE).
+Kode ini terbuka untuk dilihat dan dinilai, tetapi bukan open source. Pemakaian di sekolah berbayar dan sudah termasuk bantuan pemasangan sampai berjalan. Kebutuhan khusus bisa ditambahkan per sekolah. [Hubungi kami](https://thesettlement.id/id/websites/picksu3), atau baca [LICENSE](LICENSE).
 
 Gagasan Dr. Ida Rohayani, M.Pd. (Universitas Singaperbangsa Karawang). Dikembangkan bersama Aldian Hudaya (Asosiasi Profesi Pendidik dan Peneliti Sosiologi Indonesia).
