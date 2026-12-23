@@ -147,7 +147,7 @@ test("data demo: guru dan ruangan tidak dobel, GEO1 bentrok SOS1 dan dua-duanya 
 
 test("seed demo menolak database sekolah sungguhan", async () => {
   await db.update(t.settings).set({ isDemo: false });
-  expect(seedDemo(db)).rejects.toThrow("bukan demo");
+  await expect(seedDemo(db)).rejects.toThrow("bukan demo");
   await db.update(t.settings).set({ isDemo: true });
 });
 
