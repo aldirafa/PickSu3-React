@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "bun scripts/prepare-deploy.ts && bun run build",
+  "regions": ["sin1"],
+  "crons": [{ "path": "/api/cron/reset-demo", "schedule": "0 19 * * *" }]
+}

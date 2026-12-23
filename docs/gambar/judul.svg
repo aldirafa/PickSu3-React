@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="t d">
+  <title id="t">PickSu3</title>
+  <desc id="d">Siswa memilih mapel, jadwalnya tersusun sendiri. Di kanan, papan jadwal dengan kartu mapel berwarna.</desc>
+  <rect width="1200" height="400" rx="20" fill="#16204f"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" fill="#fff">
+    <text x="56" y="132" font-size="88" font-weight="800" letter-spacing="-2">PickSu3</text>
+    <text x="58" y="204" font-size="34" font-weight="600">Siswa memilih mapel,</text>
+    <text x="58" y="248" font-size="34" font-weight="600">jadwalnya tersusun sendiri.</text>
+    <text x="58" y="312" font-size="22" fill="#e4e8ed">Untuk sekolah Kurikulum Merdeka,</text>
+    <text x="58" y="342" font-size="22" fill="#e4e8ed">Cambridge, dan kurikulum lain.</text>
+  </g>
+  <g id="papan" transform="translate(610 40)">
+    <rect width="542" height="320" rx="10" fill="#e4e8ed"/>
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600" fill="#16204f" text-anchor="middle">
+      <text x="61" y="28">Senin</text><text x="166" y="28">Selasa</text><text x="271" y="28">Rabu</text><text x="376" y="28">Kamis</text><text x="481" y="28">Jumat</text>
+    </g>
+    <g fill="#fff">
+      <rect x="12" y="40" width="98" height="268" rx="4"/><rect x="117" y="40" width="98" height="268" rx="4"/><rect x="222" y="40" width="98" height="268" rx="4"/><rect x="327" y="40" width="98" height="268" rx="4"/><rect x="432" y="40" width="98" height="268" rx="4"/>
+    </g>
+    <g stroke="#e4e8ed" stroke-width="4"><path d="M12 85H530M12 130H530M12 175H530M12 220H530M12 265H530"/></g>
+    <rect x="12" y="40" width="98" height="133" rx="4" fill="#d6b48c"/><rect x="222" y="40" width="98" height="88" rx="4" fill="#d6b48c"/>
+    <rect x="117" y="40" width="98" height="133" rx="4" fill="#f7a35c"/><rect x="327" y="177" width="98" height="88" rx="4" fill="#f7a35c"/>
+    <rect x="12" y="177" width="98" height="88" rx="4" fill="#f9d648"/><rect x="327" y="40" width="98" height="133" rx="4" fill="#f9d648"/>
+    <rect x="222" y="132" width="98" height="133" rx="4" fill="#94bdf6"/>
+    <rect x="432" y="132" width="98" height="133" rx="4" fill="#94bdf6" transform="rotate(-5 481 198)"/>
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="700" fill="#16204f">
+      <text x="22" y="68">GEO1</text><text x="232" y="68">GEO1</text><text x="127" y="68">SOS2</text><text x="337" y="205">SOS2</text><text x="22" y="205">EKO1</text><text x="337" y="68">EKO1</text><text x="232" y="160">FIS3</text><text x="442" y="160" transform="rotate(-5 481 198)">FIS3</text>
+    </g>
+  </g>
+</svg>

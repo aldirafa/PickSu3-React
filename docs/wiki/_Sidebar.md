@@ -1,0 +1,6 @@
+- [Beranda](Home.md)
+- [Panduan admin](Panduan-Admin.md)
+- [Panduan guru](Panduan-Guru.md)
+- [Panduan siswa](Panduan-Siswa.md)
+- [Instalasi sekolah](Instalasi-Sekolah.md)
+- [Arsitektur](Arsitektur.md)

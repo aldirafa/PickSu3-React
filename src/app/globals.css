@@ -1,0 +1,87 @@
+@import "tailwindcss";
+@import "@fontsource-variable/gabarito";
+@import "@fontsource-variable/hanken-grotesk";
+
+:root {
+  color-scheme: light;
+  --asturo-kuning: #f9d648;
+  --asturo-jingga: #f7a35c;
+  --asturo-merahmuda: #f59ab8;
+  --asturo-hijau: #86cf84;
+  --asturo-toska: #69ccc5;
+  --asturo-biru: #94bdf6;
+  --asturo-ungu: #bda6f0;
+  --asturo-cokelat: #d6b48c;
+}
+
+@theme {
+  --color-abu-50: #f2f4f7;
+  --color-abu-100: #e4e8ed;
+  --color-abu-300: #bcc5cf;
+  --color-abu-600: #56616e;
+  --color-tinta: #16204f;
+  --color-pulpen: #2b46d4;
+  --color-pulpen-tua: #2036a8;
+  --color-stabilo: #ffe45c;
+  --color-stempel: #b8233b;
+  --color-lolos: #1b7048;
+  --font-sans: "Hanken Grotesk Variable", system-ui, sans-serif;
+  --font-judul: "Gabarito Variable", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-tinta antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-judul font-semibold text-balance;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-pulpen;
+  }
+  button:not(:disabled),
+  summary,
+  select {
+    cursor: pointer;
+  }
+  input:not([type="checkbox"], [type="radio"], [type="file"]),
+  select,
+  textarea {
+    @apply w-full rounded-md border border-abu-300 bg-white px-3 py-2 text-base sm:text-[0.95rem];
+  }
+  table {
+    @apply w-full text-left text-[0.95rem] tabular-nums;
+  }
+  th {
+    @apply border-b-2 border-tinta px-2 py-2 align-bottom font-semibold;
+  }
+  td {
+    @apply border-b border-abu-100 px-2 py-2 align-top;
+  }
+}
+
+@layer components {
+  .tombol {
+    @apply inline-flex min-h-11 items-center justify-center rounded-md bg-pulpen px-4 py-2 font-semibold text-white hover:bg-pulpen-tua disabled:bg-abu-300 disabled:text-abu-600;
+  }
+  .tombol-tipis {
+    @apply inline-flex min-h-9 items-center justify-center rounded-md border border-abu-300 bg-white px-3 py-1 font-medium text-tinta hover:border-tinta;
+  }
+  .tautan {
+    @apply font-medium text-pulpen underline underline-offset-3 hover:text-pulpen-tua;
+  }
+}
+
+/* Kartu mapel "ditempel" ke papan saat susunannya berubah. */
+@keyframes tempel {
+  from {
+    transform: rotate(-3deg) scale(1.08);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .tempel {
+    animation: tempel 180ms ease-out;
+  }
+}

@@ -1,0 +1,48 @@
+LISENSI PICKSU3
+Hak Cipta (c) 2022-2026 Dr. Ida Rohayani, M.Pd. dan Aldian Hudaya.
+Semua hak dilindungi.
+
+Gagasan : Dr. Ida Rohayani, M.Pd. (Universitas Singaperbangsa Karawang)
+Pengembang : Aldian Hudaya (Asosiasi Profesi Pendidik dan Peneliti Sosiologi Indonesia)
+
+Kode sumber ini dibuka agar bisa dilihat dan dinilai. Ini bukan perangkat lunak
+open source, dan pemakaiannya di sekolah atau lembaga lain berbayar.
+
+1. YANG BOLEH TANPA MEMBAYAR
+   a. Membaca kode sumber di repositori ini.
+   b. Menjalankannya di komputer sendiri dengan data fiktif, semata-mata untuk
+      menilai apakah PickSu3 cocok bagi lembaga Anda.
+   c. Mengirim laporan masalah atau usulan perubahan ke repositori ini.
+
+2. YANG MEMERLUKAN PERJANJIAN BERBAYAR
+   a. Memakai PickSu3, seluruhnya atau sebagian, untuk kegiatan nyata di sekolah
+      atau lembaga mana pun, termasuk lembaga nirlaba dan uji coba dengan data
+      siswa sungguhan.
+   b. Memasang, menghosting, atau mengoperasikannya untuk pihak lain.
+   c. Menyalin, mengubah, menyebarkan, menjual, atau membuat karya turunannya di
+      luar yang diizinkan pasal 1.
+
+3. USULAN PERUBAHAN
+   Dengan mengirim usulan perubahan, Anda mengizinkan pemegang hak cipta memakai,
+   mengubah, dan melisensikannya sebagai bagian dari PickSu3 tanpa imbalan.
+
+4. KOMPONEN PIHAK KETIGA
+   Pustaka dan huruf pihak ketiga tetap mengikuti lisensinya masing-masing.
+   Hak pengguna GitHub menurut Ketentuan Layanan GitHub tidak dikurangi.
+
+5. TANPA JAMINAN
+   Perangkat lunak ini disediakan "sebagaimana adanya", tanpa jaminan apa pun,
+   tersurat maupun tersirat. Sejauh diizinkan hukum, pemegang hak cipta tidak
+   bertanggung jawab atas kerugian yang timbul dari pemakaiannya. Jaminan bagi
+   pelanggan diatur dalam perjanjian masing-masing.
+
+6. HUKUM YANG BERLAKU
+   Lisensi ini tunduk pada hukum Republik Indonesia.
+
+Untuk memakai PickSu3 di sekolah Anda: https://thesettlement.id/
+
+---
+English summary (the Indonesian text prevails): source-available, not open
+source. You may read the code and run it locally with fictional data to evaluate
+it. Any real use by a school or other organization, hosting, redistribution or
+derivative work requires a paid agreement. Contact: https://thesettlement.id/
