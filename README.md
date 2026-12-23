@@ -2,7 +2,7 @@
 
 PickSu3 adalah platform pemilihan mapel untuk sekolah yang membolehkan siswa memilih pelajaran tahun berikutnya. Siswa memilih mapel, PickSu3 mencarikan kelas yang tidak bentrok dan masih ada kursinya.
 
-**[Pasang di sekolahmu](https://thesettlement.id/)** | [Panduan lengkap](docs/wiki/Home.md) | [Coba di komputer sendiri](#coba-di-komputer-sendiri)
+**[Coba demonya](https://picksu3-react.vercel.app)** | [Pasang di sekolahmu](https://thesettlement.id/) | [Panduan lengkap](https://github.com/aldirafa/PickSu3-React/wiki) | [Coba di komputer sendiri](#coba-di-komputer-sendiri)
 
 <img src="docs/gambar/siswa.png" width="100%" alt="Halaman siswa: daftar mapel dengan sisa kursi di kiri, papan jadwal mingguan di kanan.">
 

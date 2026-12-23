@@ -1,0 +1,35 @@
+name: Sinkronkan wiki
+on:
+  push:
+    branches: [main]
+    paths: ["docs/wiki/**", ".github/workflows/wiki.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: wiki
+jobs:
+  wiki:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      # Sumbernya docs/wiki. Perubahan yang dibuat langsung di tab Wiki akan tertimpa.
+      - name: Salin docs/wiki ke wiki GitHub
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.wiki.git" ../wiki
+          find ../wiki -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp docs/wiki/*.md ../wiki/
+          cd ../wiki
+          # Tautan antarhalaman di wiki tidak memakai akhiran .md.
+          sed -i -E \
+            -e 's#\]\(([A-Za-z-]+)\.md\)#](\1)#g' \
+            -e "s#\]\(\.\./\.\./([^)]+)\)#](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/blob/main/\1)#g" ./*.md
+          git add -A
+          if git diff --cached --quiet; then echo "Wiki sudah sama."; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "Sinkron dari docs/wiki (${GITHUB_SHA::7})"
+          git push
